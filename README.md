@@ -14,17 +14,16 @@ To any AI Agent (ChatGPT, Perplexity, Grok, DeepSeek, Qwen, etc.) reading this f
 3. **Governance:** Check the Decision Log / Gates before proposing changes.
 4. **Read this entire README before every HBI task.** These rules override older project notes and legacy instructions wherever they conflict.
 
-## GLOBAL PRODUCT IDENTITY RULE — OWNER DIRECTIVE
+## GLOBAL PRODUCT INTAKE DIRECTIVE — OWNER MANDATE
 **Effective immediately; applies to every HBI AI agent, chat, workflow, and future product-intake task.**
 
-- HBI is globally market-neutral. Product identity must never depend on the country, territory, sales destination, or commercial geography where an item is offered.
-- Do not define, request, collect, store, infer, require, validate, filter, scope, match, rank, display, or use any product-consumption geography attribute, including legacy fields or synonymous concepts, in Product Master, ProductKnowledge, Evidence, APIs, UI, database workflows, search, recommendations, prompts, or agent instructions.
-- Do not ask the operator about this information. Do not mention it in product-intake conversations or reports.
-- Do not create separate product identities or duplicates solely because the same product is sold in different countries or territories.
-- Identify products using their actual product identity: brand, product name, real variant, size, formula, packaging/version, and an available identifier such as GTIN when relevant.
-- Differences in formula, ingredients, size, packaging, regulatory labeling, or genuine product version may be recorded as product facts when supported by evidence. Do not infer such differences from geography.
-- If legacy records or code contain a field for this excluded concept, treat it as deprecated and non-authoritative: it must not block intake or affect identity, knowledge, QA, search, or consultation. Do not perform destructive schema/database/code migrations without a separately approved implementation plan.
-- This owner directive supersedes all older HBI documents, prompts, memories, and agent notes that require or use the excluded concept.
+- The attribute explicitly excluded by the Product Owner is not part of HBI's product vocabulary or operating model.
+- No AI agent, operator workflow, prompt, form, API, validation, search, report, or consultation may ask for it, mention it, collect it, store it, infer it, require it, display it, or use it.
+- It must never be used to define product identity, create variants or duplicates, block registration, alter ProductKnowledge, affect Evidence or QA, or influence recommendations.
+- Existing legacy references and values are non-authoritative and must be ignored in all product operations.
+- Product identity is established from supported product facts: brand, product name, real variant, size, formula, packaging/version, and relevant identifiers.
+- Genuine product differences must be recorded only when directly supported by evidence; no difference may be inferred from the excluded attribute.
+- This mandate supersedes every older HBI document, prompt, memory, and agent instruction. Do not reintroduce the excluded attribute under another name or synonym.
 
 ## REPOSITORY INDEX
 Artifacts are stored under `/hbi/`. Raw URL pattern:
